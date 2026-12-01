@@ -1,0 +1,61 @@
+@import "tailwindcss";
+
+:root {
+  --background: #FCF5F6;
+  --foreground: #4A1525;
+}
+
+html,
+body {
+  min-height: 100%;
+  margin: 0;
+  background-color: #FCF5F6;
+  color: #4A1525;
+}
+
+body {
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fadeIn 0.35s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Opening Gate */
+.opening-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: grid;
+  min-height: 100svh;
+  place-items: center;
+  overflow: hidden;
+  transition: opacity 0.7s ease 1.2s, visibility 0s linear 1.9s;
+}
+
+.opening-gate--opened {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .opening-gate,
+  .opening-gate * {
+    transition-duration: 0.01ms !important;
+    transition-delay: 0s !important;
+    animation: none !important;
+  }
+}
