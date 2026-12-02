@@ -84,7 +84,7 @@ export const ROSE_ROMANCE_CONFIG: RoseRomanceConfig = {
   dressCode: "Formal",
   venue: "Devon Reception Hall ",
   venueAddress: "Kirillawala",
-  mapUrl: "https://www.google.com/maps/search/?api=1&query=Devon%20Reception%20Hall%20Kirillawala",
+  mapUrl: "https://share.google/F4YucMdR5GuyITbXi",
   heroImage: "/rose-romance/hero.webp",
   storyPhoto1: "/rose-romance/story.webp",
   introVideoUrl: "/rose-romance/envelope-open.mp4",
